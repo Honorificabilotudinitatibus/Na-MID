@@ -1,2 +1,2 @@
-# Na-中
-这是论文 "Beyond the Embedding: Manifold-Guided Dynamic Learning for Semi-Supervised Medical Image Segmentation" 的官方代码库。完整的代码很快就会提供。
+# MDL-Seg
+This is the official code repository for the paper "Beyond the Embedding: Manifold-Guided Dynamic Learning for Semi-Supervised Medical Image Segmentation". The complete code will be available soon.
