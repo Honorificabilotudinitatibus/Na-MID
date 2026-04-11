@@ -1,9 +1,5 @@
 # MDL-Seg
 
-This is the official code repository for the paper "Beyond the Embedding: Manifold-Guided Dynamic Learning for Semi-Supervised Medical Image Segmentation". The complete code is available now.
-
-# MDL-Seg
-
 Official PyTorch implementation for the paper:
 
 **Beyond the Embedding: Manifold-Guided Dynamic Learning for Semi-Supervised Medical Image Segmentation**
