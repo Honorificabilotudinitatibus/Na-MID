@@ -16,12 +16,8 @@ This repository provides semi-supervised medical image segmentation with domain-
 - PyTorch + CUDA (match your GPU driver)
 - Typical dependencies (install as needed): `numpy`, `torchvision`, `tensorboardX`, `tqdm`, `matplotlib`, `Pillow`, `scipy`, `opencv-python`, `einops`, `timm`, `medpy` (used by `test.py` for HD/ASD metrics)
 
-Example:
 
-```bash
-pip install torch torchvision tensorboardX tqdm matplotlib pillow scipy opencv-python einops timm medpy
-
-# Data preparation
+### Data preparation
 
 Dataloaders expect a layout compatible with the original Fundus / Prostate / MNMS setups used in the project. Default relative paths inside `dataloaders/dataloader.py` often look like `../../data/...`; **you must point `train_data_path` (and test paths in `test.py`) to your local dataset root.**
 
