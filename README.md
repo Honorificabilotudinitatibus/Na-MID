@@ -1,2 +1,2 @@
-# Na-MID
-This is the official code repository for the paper "Natural Intermediate Domains Mitigate Distribution Discrepancy: Manifold-Based Adaptive Domain Generation for Semi-Supervised Cross-Domain Medical Image Segmentation". The complete code will be available soon.
+# Na-中
+这是论文 "Beyond the Embedding: Manifold-Guided Dynamic Learning for Semi-Supervised Medical Image Segmentation" 的官方代码库。完整的代码很快就会提供。
